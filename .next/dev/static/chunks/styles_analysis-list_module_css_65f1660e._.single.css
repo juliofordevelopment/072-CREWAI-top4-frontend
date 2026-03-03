@@ -1,0 +1,27 @@
+/* [project]/styles/analysis-list.module.css [client] (css) */
+.analysis-list-module__khc-na__list {
+  margin-top: 8px;
+}
+
+.analysis-list-module__khc-na__listTitle {
+  color: #555;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.analysis-list-module__khc-na__loading {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+}
+
+.analysis-list-module__khc-na__empty {
+  text-align: center;
+  color: #888;
+  background: #fff;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 1px 3px #0000001a;
+}
+
+/*# sourceMappingURL=styles_analysis-list_module_css_65f1660e._.single.css.map*/

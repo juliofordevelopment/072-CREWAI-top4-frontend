@@ -1,0 +1,58 @@
+/* [project]/styles/analysis-form.module.css [client] (css) */
+.analysis-form-module__aD519G__formContainer {
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  padding: 20px;
+  box-shadow: 0 1px 3px #0000001a;
+}
+
+.analysis-form-module__aD519G__inputRow {
+  gap: 12px;
+  display: flex;
+}
+
+.analysis-form-module__aD519G__companySelect {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 16px;
+}
+
+.analysis-form-module__aD519G__analyzeBtn {
+  color: #fff;
+  cursor: pointer;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.analysis-form-module__aD519G__analyzeBtn:hover {
+  background-color: #1d4ed8;
+}
+
+.analysis-form-module__aD519G__analyzeBtn:disabled {
+  cursor: not-allowed;
+  background-color: #93c5fd;
+}
+
+.analysis-form-module__aD519G__loadingText {
+  color: #2563eb;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.analysis-form-module__aD519G__errorText {
+  color: #dc2626;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/*# sourceMappingURL=styles_analysis-form_module_css_65f1660e._.single.css.map*/
